@@ -1,0 +1,22 @@
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Dataset
+dataset/
+
+# Extracted features
+results/features/
+
+# Trained models
+models/*.pkl
+models/*.joblib
+models/*.npy
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Temporary files
+*.log
+.DS_Store
