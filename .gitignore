@@ -1,22 +1,22 @@
-# Python environment
-.venv/
+# Python
 __pycache__/
 *.pyc
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
 
 # Dataset
 dataset/
+*.csv
+*.npy
 
-# Extracted features
-results/features/
-
-# Trained models
-models/*.pkl
-models/*.joblib
-models/*.npy
-
-# Jupyter checkpoints
-.ipynb_checkpoints/
-
-# Temporary files
-*.log
-.DS_Store
+# Model files
+*.pkl
+*.h5
+*.pt
+*.pth
